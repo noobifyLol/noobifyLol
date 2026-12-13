@@ -3,9 +3,9 @@
 ## About Me
 ![he/him](https://img.shields.io/badge/he/him-0099FF)
 
-I'm Prince Wang, a junior at Northwest High School (Germantown, MD) in the MC2 program at Montgomery College. I like building tools for problems I've run into myself, from game automation to CAD and financial literacy. I go by **noobifyLol** online.
+I'm Prince Wang, a junior at Northwest High School. I like building tools for problems I've run into myself. I go by **noobifyLol** online.
 
-You can check out some of the stuff I've built below!
+You can check out some of the stuff I've built below.
 
 ## Portfolio
 - [Budget Buddy](https://github.com/noobifyLol/budget_buddy_website) - A financial-literacy game for mobile and web (2026 Congressional App Challenge winner, MD-8)
