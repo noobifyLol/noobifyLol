@@ -13,7 +13,6 @@ You can check out some of the stuff I've built below!
 - [Rubik's Cube Simulator & Solver](https://github.com/noobifyLol/rubix_cube_project) - A 3D cube in the browser that solves any scramble in under 500 ms
 - [Phantom Weight](https://github.com/noobifyLol/Phantom_Weight_Cyber_Systems) - A VR device that lets you feel an object's weight (3rd place, UMD Jumpstart)
 - [Vision Project](https://github.com/noobifyLol/Vision_project) - Point at a word on a page and get its definition with hand tracking + OCR (in progress, with a teammate)
-- [Background Scripts](https://github.com/noobifyLol/Background-Scripts) - Java input-automation scripts, my first project
 
 ## Stats
 ![GitHub stats](https://github-readme-stats.vercel.app/api?username=noobifyLol&show_icons=true&theme=dark&include_all_commits=true)
