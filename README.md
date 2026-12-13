@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Junior at Northwest High School in the MC2 program at Montgomery College.<br>
+  Junior at Northwest High School<br>
   Interested in computer engineering, embedded systems and graphics.
 </p>
 
