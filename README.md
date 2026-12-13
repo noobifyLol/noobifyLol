@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Junior at Northwest High School (Germantown, MD) in the MC2 program at Montgomery College.<br>
+  Junior at Northwest High School in the MC2 program at Montgomery College.<br>
   Interested in computer engineering, embedded systems and graphics.
 </p>
 
@@ -27,12 +27,12 @@
 
 - [Vision Project](https://github.com/noobifyLol/Vision_project): Point at a word on a page and get its definition, using hand tracking + OCR (with a teammate)
 - [CAD AI Generator](https://github.com/noobifyLol/CAD_AI): Turns plain-English prompts into Onshape FeatureScript CAD parts
-- [Budget Buddy](https://budget-buddy-app-kappa.vercel.app): A free financial-literacy game for mobile and web. I lead the 7-person team as App Director (2026 Congressional App Challenge winner, MD-8)
+- [Budget Buddy](https://budget-buddy-app-kappa.vercel.app): A free financial-literacy game for mobile and web. (2026 Congressional App Challenge winner, MD-8)
 
 ## Other projects
 
 - [Rubik's Cube Simulator & Solver](https://github.com/noobifyLol/rubix_cube_project): A 3D cube in the browser that solves any scramble in under 500 ms
-- [Phantom Weight](https://github.com/noobifyLol/Phantom_Weight_Cyber_Systems): A VR device that lets you feel an object's weight (3rd place, UMD Jumpstart)
+- [Phantom Weight](https://github.com/noobifyLol/Phantom_Weight_Cyber_Systems): A VR device that lets you feel an object's weight (3rd place in Excellence in Engineering, UMD Jumpstart)
 
 ## Stats
 
