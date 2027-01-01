@@ -21,7 +21,7 @@
 
 **Frameworks & tools:** Flutter, Supabase, React, Node.js/Express, Spring Boot, Unity, Three.js, Git, Figma
 
-**Hardware & CAD:** Onshape, PID control, CAN bus 
+**Hardware & CAD:** Onshape, PID control, CAN bus, Microelectriconics, Circuits 
 
 ## Currently working on
 
