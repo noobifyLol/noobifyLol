@@ -21,7 +21,7 @@
 
 **Frameworks & tools:** Flutter, Supabase, React, Node.js/Express, Spring Boot, Unity, Three.js, Git, Figma
 
-**Hardware & CAD:** Onshape, PID control, CAN bus (FRC Team 4638)
+**Hardware & CAD:** Onshape, PID control, CAN bus 
 
 ## Currently working on
 
