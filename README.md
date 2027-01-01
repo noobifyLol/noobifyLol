@@ -36,6 +36,6 @@
 
 ## Stats
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=noobifyLol&show_icons=true&theme=dark&include_all_commits=true)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=noobifyLol&show_icons=true&theme=dark&include_all_commits=true)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=noobifyLol&layout=compact&theme=dark)
+![Top languages](https://github-stats-extended.vercel.app/api/top-langs/?username=noobifyLol&layout=compact&theme=dark)
